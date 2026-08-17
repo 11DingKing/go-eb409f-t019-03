@@ -61,7 +61,7 @@ func NewWorkOrder(id, cabinID string, station Station, typ WorkOrderType, reason
 		Reason:           reason,
 		CreatedAt:        now,
 		DispatchDeadline: now.Add(dispatchWindow),
-		CloseDeadline:    now.Add(closeWindow - dispatchWindow),
+		CloseDeadline:    now.Add(closeWindow),
 	}
 }
 
